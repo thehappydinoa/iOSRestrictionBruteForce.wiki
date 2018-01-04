@@ -8,5 +8,5 @@
 
 1. Open iTunes. Click iTunes in the menu bar, then choose Preferences.
 2. Click Devices.
-3. Control-click the backup that you want, then choose Show in Finder.
+3. Control-click the backup that you want, then choose Show in File Manager.
 4. Devices Preferences
