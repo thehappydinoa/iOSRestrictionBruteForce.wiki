@@ -7,6 +7,17 @@
 
 3. Open with preferred [XML](https://wikipedia.org/wiki/XML) editor or browser
 
+```xml
+<plist version="1.0">
+<dict>
+<key>RestrictionsPasswordKey</key>
+<data>ITpUEdVlGpgomc48qwqRHBGj7oM=</data>
+<key>RestrictionsPasswordSalt</key>
+<data>uzVgrg==</data>
+</dict>
+</plist>
+```
+
 4. Copy `RestrictionsPasswordKey` and enter it when asked for a Secret Key
 
 5. Copy `RestrictionsPasswordSalt` and enter it when asked for a Salt
