@@ -10,3 +10,5 @@
 2. Click Devices.
 3. Control-click the backup that you want, then choose Show in Finder.
 4. Devices Preferences
+
+![Find Backup](https://support.apple.com/library/content/dam/edam/applecare/images/en_US/mac_apps/itunes/macos-itunes12-5-3-device-preferences-backups-show-in-finder.jpg)
