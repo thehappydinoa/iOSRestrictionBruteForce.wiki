@@ -7,6 +7,7 @@
 
 3. Open with preferred [XML](https://wikipedia.org/wiki/XML) editor or browser
 
+Will look similar to this:
 ```xml
 <plist version="1.0">
 <dict>
