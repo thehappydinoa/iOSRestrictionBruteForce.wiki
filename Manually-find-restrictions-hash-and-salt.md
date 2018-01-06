@@ -10,12 +10,12 @@
 Will look similar to this:
 ```xml
 <plist version="1.0">
-<dict>
-<key>RestrictionsPasswordKey</key>
-<data>ITpUEdVlGpgomc48qwqRHBGj7oM=</data>
-<key>RestrictionsPasswordSalt</key>
-<data>uzVgrg==</data>
-</dict>
+    <dict>
+        <key>RestrictionsPasswordKey</key>
+        <data>r3JS9BgcHea1hxFIeAAR7z0Il2w=</data>
+        <key>RestrictionsPasswordSalt</key>
+        <data>gdJ0YA==</data>
+    </dict>
 </plist>
 ```
 
