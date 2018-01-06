@@ -14,7 +14,7 @@ Will look similar to this:
     <key>RestrictionsPasswordKey</key>
     <data>r3JS9BgcHea1hxFIeAAR7z0Il2w=</data>
     <key>RestrictionsPasswordSalt</key>
-    <data>gdJ0YA==</data>
+    <data>osz+8g==</data>
 </dict>
 </plist>
 ```
